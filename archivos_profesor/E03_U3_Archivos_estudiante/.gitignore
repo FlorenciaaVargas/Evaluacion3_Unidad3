@@ -10,3 +10,9 @@ __pycache__/
 *.bbl
 *.blg
 *.log.latex
+
+# Archivos temporales y respaldos
+informe_overleaf.zip
+.DS_Store
+__MACOSX/
+*.synctex.gz

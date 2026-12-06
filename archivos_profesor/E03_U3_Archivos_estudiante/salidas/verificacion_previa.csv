@@ -1,0 +1,4 @@
+caso,prueba,valor,referencia,tolerancia,unidad,cumple,observacion
+M1,Resultante nodal calculada,-40000.0,-40000.0,1e-06,N,True,"Comprobacion previa al solver, caso base"
+M2,Resultante nodal calculada,-40000.0,-40000.0,1e-06,N,True,"Comprobacion previa al solver, caso base"
+M3,Resultante nodal calculada,-40000.0,-40000.0,1e-06,N,True,"Comprobacion previa al solver, caso base"
