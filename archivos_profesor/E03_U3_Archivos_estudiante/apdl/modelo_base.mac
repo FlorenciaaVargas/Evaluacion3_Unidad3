@@ -1,0 +1,27 @@
+/CLEAR,START
+! Caso base M1: unidades N, mm, MPa; fuerzas hacia -Y.
+LARGO=5000
+ANCHO=200
+HMAD=300
+HCON=100
+EMAD=10000
+ECON=30000
+CARGAQ=8
+NX=40
+NYM=6
+NYC=2
+/PREP7
+! PENDIENTE: PLANE182, KEYOPT(1)=2, KEYOPT(3)=3, R y materiales.
+/INPUT,malla_base,mac
+! PENDIENTE: apoyos, fuerzas consistentes (peso propio desactivado).
+FINISH
+/SOLU
+! PENDIENTE: solucion estatica lineal y salidas.
+FINISH
+/POST1
+SET,LAST
+RSYS,0
+ALLSEL,ALL
+! PENDIENTE: UMID, RAY, RBY, SXM, SXC usando los nodos de consulta.
+! SXM y SXC: seleccionar cada material, no promediar a traves de la interfaz.
+FINISH
