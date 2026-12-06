@@ -1,13 +1,5 @@
 ## Análisis estructural de una viga bicapa mediante APDL y PyMAPDL
 
-### Integrantes
-
-- Violeta Ormazábal Leiva
-- Florencia Vargas Garrido
-
-Departamento de Ingeniería en Obras Civiles  
-Universidad de Santiago de Chile
-
 ## 1. Descripción del proyecto
 
 El objetivo de este trabajo es analizar el comportamiento estructural de una viga simplemente apoyada, compuesta por una capa inferior de madera y una capa superior de hormigón, sometida a una carga uniformemente distribuida.
